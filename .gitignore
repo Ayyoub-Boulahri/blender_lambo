@@ -1,0 +1,16 @@
+# Blender backups and autosaves
+*.blend1
+*.blend2
+*.blend@
+quit.blend
+
+# Rendered frame sequences (the finished videos are kept)
+frames/
+film/
+
+# Python and OS clutter
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini
+.DS_Store
